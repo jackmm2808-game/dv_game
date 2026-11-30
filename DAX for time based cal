@@ -1,0 +1,11 @@
+ new table ........date table = CALENDAR(MIN(Orders[Order Date]),MAX(Orders[Order Date]))
+ new col .........year = YEAR('date table'[Date])
+ month = FORMAT('date table'[Date],"mmm")
+month number = MONTH('date table'[Date])
+drag table from date table[date] and drop to order[order[date]]
+new measure .....ytd sales = TOTALYTD([total_sales],'date table'[Date])
+mtd=TOTALMTD([total_sales],'date table'[Date])
+ last year = CALCULATE([total_sales],SAMEPERIODLASTYEAR('date table'[Date]))
+ last months..........previousmonth
+ moving avg = AVERAGEX(DATESINPERIOD('date table'[Date],MAX('date table'[Date]),-3,MONTH),[total_sales])
+ line chart x axis date y axis total sales
