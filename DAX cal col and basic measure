@@ -1,0 +1,5 @@
+total amount = Orders[Quantity]*Orders[Unit Price]
+total_profit = SUM(Orders[Profit])
+ total_sales = SUM(Orders[Unit Price])
+ click on table view and take card visulaized for total profit
+ total sales
