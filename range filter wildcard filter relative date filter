@@ -1,0 +1,20 @@
+range:
+
+category....col shelf
+profit /sales...... row 
+drag profit/sales.....filter shelf
+select range 
+
+wildcard:
+cat...col
+profit...row
+product name/country...filter
+select wildcard ....match value eg india 
+
+relative:
+cat...col
+sales...row
+order date..filter 
+filter field dialog box select relative date ....next 
+select last and type 20 ..ok 
+right click order date select show filter 
